@@ -10,7 +10,7 @@ android {
     namespace = "com.nicos.sample_foreground_service_flutter"
     buildToolsVersion = "37.0.0"
     compileSdk = 37
-    ndkVersion = "29.0.14206865"
+    ndkVersion = "30.0.16248370"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
