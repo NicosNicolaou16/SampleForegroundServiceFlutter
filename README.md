@@ -74,7 +74,7 @@ Update your `AndroidManifest.xml` to include the necessary permissions and servi
 ## 🔧 Versioning
 
 - **Flutter SDK:** **3.50.4**
-- **Dart Version:** **3.12.2**
+- **Dart Version:** **3.14.4**
 
 ## 📚 References & Tutorials
 
